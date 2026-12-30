@@ -1,0 +1,20 @@
+# Kolory: &d, &5 itd. oraz hex w formacie &#RRGGBB
+# true  = gdy brakuje miejsca, reszta itemów wypada pod nogi
+# false = nie wydawaj kitu, dopóki gracz nie zwolni miejsca
+drop-if-full: true
+# Automatycznie zakłada zbroję z kitu na puste sloty
+auto-equip-armor: true
+
+titles:
+  main: "&#7B2CBF&l✦ PurpleKits ✦"
+  preview: "&#7B2CBFPodgląd: &#C77DFF%kit%"
+  edit: "&#7B2CBFEdycja: &#C77DFF%kit%"
+
+messages:
+  prefix: "&#9D4EDD&lPurpleKits &8» "
+  no-permission: "&#FF70C0Nie masz dostępu do kitu &f%kit%&#FF70C0."
+  cooldown: "&#FF70C0Kit &f%kit% &#FF70C0odbierzesz za &f%time%&#FF70C0."
+  claimed: "&#C77DFFOdebrano kit &f%kit%&#C77DFF!"
+  empty-kit: "&#FF70C0Kit &f%kit% &#FF70C0jest pusty."
+  no-space: "&#FF70C0Potrzebujesz &f%slots% &#FF70C0wolnych slotów."
+  players-only: "&#FF70C0Tej komendy może użyć tylko gracz."

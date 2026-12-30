@@ -1,0 +1,27 @@
+name: PurpleKits
+version: '${project.version}'
+main: pl.purplekits.PurpleKits
+api-version: '1.20'
+description: Fioletowe kity z GUI
+softdepend: [LuckPerms]
+
+commands:
+  kit:
+    description: Otwiera menu kitów
+    usage: /kit
+    permission: purplekits.use
+  akit:
+    description: Zarządzanie kitami
+    usage: /akit <create|delete|edit|setcooldown|setslot|seticon|reload>
+    permission: purplekits.admin
+
+permissions:
+  purplekits.use:
+    description: Dostęp do /kit
+    default: true
+  purplekits.admin:
+    description: Dostęp do /akit
+    default: op
+  purplekits.cooldown.bypass:
+    description: Pomija cooldowny
+    default: false
